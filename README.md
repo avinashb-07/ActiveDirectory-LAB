@@ -68,16 +68,21 @@ flowchart TB
 
 ## Documentation
 
-- [IP Addressing Plan](Documentation/IP-Plan.md)
-- [Group Policy Examples](Documentation/GPO-Examples.md)
-- [Troubleshooting Notes](Documentation/Troubleshooting.md)
+- [IP Addressing Plan](IP-Plan.md)
+- [Group Policy Examples](GPO-Examples.md)
+- [Troubleshooting Notes](Troubleshooting.md)
 
 ## Screenshots
 
-Active Directory Users
-![Active Directory Users](Screenshots/AD-Users.png)
-Client Domain Login
-![Client Domain Login](Screenshots/Client-Login.png)
-GPO Examples
-![GPO Example](Screenshots/GPOs.png)
+**Active Directory Users**
+
+![Active Directory Users](AD-Users.png)
+
+**Client Domain Login**
+
+![Client Domain Login](Client-Login.png)
+
+**GPO Examples**
+
+![GPO Example](GPOs.png)
 
